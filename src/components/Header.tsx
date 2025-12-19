@@ -1,12 +1,12 @@
-import React from 'react';
-
 const Header = () => {
     return (
         <div>
-            <ul className='flex gap-2 items-center justify-center'>
-                <a href=""><li>Home</li></a>
-                <a href=""><li>How to do</li></a>
+
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/use">Use</a></li>
             </ul>
+            
         </div>
     );
 };
